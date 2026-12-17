@@ -6,7 +6,7 @@
 /.cmd/*.log
 /.pref/config-u.json
 
-# Baseline (C:\OneDrive\Code\standards.md section 7)
+# Baseline (C:\Code\standards.md section 7)
 __pycache__/
 *.pyc
 node_modules/

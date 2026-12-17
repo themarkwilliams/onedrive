@@ -28,6 +28,6 @@ secret goes in it, notes included.
 
 ## Issues
 
-To-dos, bugs and deferred work are GitHub issues in `themarkwilliams/onedrive` (rules: `C:\OneDrive\Code\issues.md`),
+To-dos, bugs and deferred work are GitHub issues in `themarkwilliams/onedrive` (rules: `C:\Code\issues.md`),
 never TODO files or notes. Area labels: `rename` (dates, names and moves, `main.py`), `scheduling` (the Task Till
 Dawn job and launcher), `logging` (the job log and levels).
