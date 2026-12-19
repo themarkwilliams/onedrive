@@ -1,10 +1,10 @@
-/NOTES.txt
-/extract-metadata.py
-/log.xlsx
+/photo-namer/NOTES.txt
+/photo-namer/extract-metadata.py
+/photo-namer/log.xlsx
 /assets
-/.venv
-/.cmd/*.log
-/.pref/config-u.json
+/photo-namer/.venv
+/photo-namer/.cmd/*.log
+/photo-namer/.pref/config-u.json
 
 # Baseline (C:\Code\standards.md section 7)
 __pycache__/

@@ -177,7 +177,7 @@ wheels = [
 [[package]]
 name = "mark-modules"
 version = "0.1.0"
-source = { editable = "../mark-modules" }
+source = { editable = "../../mark-modules" }
 dependencies = [
     { name = "requests" },
 ]
@@ -232,7 +232,7 @@ dependencies = [
 requires-dist = [
     { name = "colorama", specifier = ">=0.4.6" },
     { name = "ffmpeg-python", specifier = ">=0.2.0" },
-    { name = "mark-modules", editable = "../mark-modules" },
+    { name = "mark-modules", editable = "../../mark-modules" },
     { name = "numpy", specifier = ">=2.2.6" },
     { name = "openpyxl", specifier = ">=3.1.5" },
     { name = "pandas", specifier = ">=2.2.3" },

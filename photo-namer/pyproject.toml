@@ -1,7 +1,7 @@
 [project]
 name = "onedrive-photo-namer"
 version = "0.1.0"
-description = "Add your description here"
+description = "Renames camera uploads to YYYY-MM-DD HH.MM.SS and moves them (the first tool in the onedrive repo)"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
@@ -16,4 +16,4 @@ dependencies = [
 ]
 
 [tool.uv.sources]
-mark-modules = { path = "../mark-modules", editable = true }
+mark-modules = { path = "../../mark-modules", editable = true }
