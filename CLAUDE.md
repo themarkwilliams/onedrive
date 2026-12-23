@@ -10,7 +10,7 @@ it, notes included.
 | `assets\` | Repo artwork (gitignored) |
 
 A new tool gets its own folder, its own uv project (mark-modules path `../../mark-modules`), a launcher that calls
-`C:\Code\mark-modules\bin\runjob.cmd`, and a row here and in `README.md`.
+mark-modules' `runjob.cmd` by a relative path (`%~dp0..\..\..\mark-modules\bin\runjob.cmd`), and a row here and in `README.md`.
 
 ## Issues
 

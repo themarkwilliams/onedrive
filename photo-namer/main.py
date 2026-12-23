@@ -28,17 +28,6 @@ def say(level, *args, sep=' ', **_):
 
 init()
 
-# X	Add argment check for final
-# X	Add Colors
-# X	Better format screen output
-# X	Actually Rename file
-# X	Move to dest directory
-# X	Log Results to Excel
-# X Add error handling to jpeg ext
-# X	Handle duplicate second pictures
-# TODO	Possibly rename the project
-# TODO     Handle DNG files - PXL_20250908_231624190.RAW-02.ORIGINAL.dng
-
 # Get Script Parameters
 scriptpath = os.path.dirname(__file__) + "\\"
 say(logging.DEBUG, scriptpath)
