@@ -4,13 +4,13 @@
 /assets
 /photo-namer/.venv
 /photo-namer/.cmd/*.log
-/photo-namer/.pref/config-u.json
 
 # Baseline (C:\Code\standards.md section 7)
 __pycache__/
 *.pyc
 node_modules/
-.pref/
+**/.pref/*
+!/photo-namer/.pref/config.example.json
 .env
 .env.*
 logs/

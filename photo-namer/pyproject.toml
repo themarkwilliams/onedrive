@@ -5,13 +5,11 @@ description = "Renames camera uploads to YYYY-MM-DD HH.MM.SS and moves them (the
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "colorama>=0.4.6",
     "ffmpeg-python>=0.2.0",
     "mark-modules",
-    "numpy>=2.2.6",
     "openpyxl>=3.1.5",
-    "pandas>=2.2.3",
     "pillow>=13.0.0",
+    "python-dateutil>=2.9",
     "pytz>=2025.2",
 ]
 

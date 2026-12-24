@@ -14,8 +14,9 @@ secret goes in it, notes included.
 
 ## Config and secrets
 
-`.pref\config.json` is tracked (public): folders, the log spreadsheet and time zone only, never secrets.
-`.pref\config-u.json` (an alternate config) is gitignored.
+`.pref\config.json` is gitignored since 2026-12-23 (#6; the repo is public and it held local paths; it was tracked
+before, so older commits still have it). `.pref\config.example.json` is the tracked template. `.pref\config-u.json`
+(an alternate config) is gitignored too.
 
 ## Gotchas and decisions
 
@@ -25,6 +26,11 @@ secret goes in it, notes included.
   folder.
 - A video with no `creation_time` tag (re-encoded, e.g. `2026_11_19_16_27_34_0.mp4`) is dated from a
   `YYYY_MM_DD_HH_MM_SS[_n]` file name, else it stays in the source folder; before #4 one such file crashed every run.
+- **Pixel names carry UTC** (`PXL_20261113_201033636` was taken at 14:10:33 local): the name fallback converts it
+  (#6, 2026-12-23; before, a DNG that Pillow can't read got the UTC time). `IMG_` names are local time.
+- Only files directly in the source folder are handled; subfolder files always failed to move (#6).
+- Levels: each rename INFO; "Date not determinable", "Filename already used" and a file that can't be moved WARNING
+  (left for the next run); a spreadsheet that can't be saved ERROR and exit 1.
 - `.gitignore` ignored itself until 2026-11-13, and the README was tracked as `readme.md`; both fixed then.
 
 ## Issues

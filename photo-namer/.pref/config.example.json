@@ -1,0 +1,6 @@
+{
+    "source": "C:\\path\\Camera Uploads Raw\\",
+    "dest": "C:\\path\\Camera Uploads\\",
+    "log": "log.xlsx",
+    "timezone": "America/Chicago"
+}
